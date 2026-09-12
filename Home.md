@@ -1,3 +1,6 @@
+# Useful Links:
+- Repository KanBan: https://github.com/orgs/ISIS3510-Team12/projects/4/views/12
+
 # Team Agreements
 
 These agreements may help the team stay organized, review work clearly, and merge changes smoothly.
