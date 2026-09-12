@@ -65,9 +65,9 @@ test/add-workflow-tests
 
 ## Branch Protection
 
-- The `main` branch will be protected.
+- The `main` and `develop` branch will be protected.
 - Changes should be merged into `develop` first, after approval in the pull request.
-- After changes are approved and ready, they can be merged from `develop` into `main` as the stable release for the sprint.
+- After changes are approved and ready, a Pull Request (PR) should be opened from develop into main to create the stable release for the sprint.
 
 ## Commit Names
 
