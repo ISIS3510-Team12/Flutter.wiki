@@ -21,12 +21,6 @@ As teammates, we already know what each person will be working on.
 - Two team meetups during the week can be useful to check progress.
 - As a proposal, Wednesday and Friday after 6 PM could be good times.
 
-## AI Responsibility
-
-- AI can be helpful for learning, understanding concepts, and clearing up doubts.
-- We should make sure we understand the code we submit.
-- If something is unclear, we can always ask each other and learn together.
-
 ## Flow of Work
 
 1. Create the issue or task.
@@ -35,7 +29,7 @@ As teammates, we already know what each person will be working on.
 4. Open a pull request to `develop`.
 5. Get approval in the pull request.
 6. Merge into `develop`.
-7. Merge from `develop` into `main` when the team agrees it is ready. The pull request to `main` represents the stable release for the sprint.
+7. Merge from `develop` into `main` when the team agrees it is ready. The pull request to `main` represents the stable release for the ms or sprint.
 
 ## Branch Naming
 
@@ -92,15 +86,6 @@ test: add workflow tests
 
 - Keep pull requests focused.
 - Explain what changed and how it was tested.
-
-## Code Reviews
-
-- Resolve comments after addressing them.
-
-## Syncing Work
-
-- Pull before starting.
-- Push your branch often.
 
 ## Before Merging
 
